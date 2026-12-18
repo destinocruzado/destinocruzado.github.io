@@ -305,3 +305,11 @@ footer .fim { font-style: italic; font-size: 1.3rem; color: var(--ouro); margin-
   .botao { padding: 18px 26px; font-size: .8rem; }
   .selos { justify-content: space-between; }
 }
+
+/* telas baixas (notebooks): título menor e aviso de rolagem sem sobrepor a frase */
+.titulo .linha { font-size: clamp(3.6rem, min(13vw, 21vh), 12rem); }
+@media (max-height: 760px) {
+  .role { bottom: 14px; gap: 6px; }
+  .role i { height: 34px; }
+  .frase { margin-bottom: 70px; }
+}
