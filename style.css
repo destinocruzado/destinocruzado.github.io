@@ -111,9 +111,11 @@ main, footer, .topo { position: relative; z-index: 2; }
   transition: all 1.3s cubic-bezier(.2, .8, .2, 1); background: inherit; -webkit-background-clip: text; background-clip: text; }
 .pronto .titulo .letra { opacity: 1; transform: none; filter: blur(0); }
 .titulo .linha:nth-child(2) { margin-top: -.06em; }
-.frase { font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.8rem); opacity: 0; transition: opacity 1.5s 3.6s; }
-.pronto .frase { opacity: 1; }
-.sobre-titulo, .ornamento { transition: opacity 1.2s 3.2s; }
+.frase { font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.8rem); }
+/* entrada com animação (não trava o sumiço ao rolar) */
+@keyframes aparece { from { opacity: 0; } }
+.cena-titulo .sobre-titulo, .cena-titulo .ornamento { animation: aparece 1.2s ease 3.2s backwards; }
+.cena-titulo .frase { animation: aparece 1.5s ease 3.6s backwards; }
 .role { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); display: grid; justify-items: center; gap: 10px;
   font-family: var(--caps); font-size: .65rem; letter-spacing: .4em; text-transform: uppercase; color: var(--ouro-esc); }
 .role i { width: 1px; height: 60px; background: linear-gradient(var(--ouro), transparent); animation: desce 2s infinite; transform-origin: top; }
