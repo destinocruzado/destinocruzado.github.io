@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destino Cruzado — um romance de Carlos Daniel Araujo Santos</title>
+  <meta name="description" content="Eles tinham treze e doze anos quando o mar pegou fogo. Destino Cruzado, o romance de Carlos Daniel Araujo Santos. Disponível na Amazon e no Kindle Unlimited.">
+  <meta property="og:title" content="Destino Cruzado — Carlos Daniel Araujo Santos">
+  <meta property="og:description" content="O fogo os separou. A luz os trará de volta.">
+  <meta property="og:image" content="assets/compartilhar.jpg">
+  <meta property="og:type" content="book">
+  <meta name="theme-color" content="#05060f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2305060f'/%3E%3Cpath d='M13 28h6l-1-16h-4z' fill='%23d9cfd6'/%3E%3Crect x='12.5' y='8' width='7' height='4' fill='%23ffd27a'/%3E%3Cpath d='M12 8l4-3 4 3z' fill='%23f2c674'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- fundo animado: estrelas, brasas e luz -->
+  <canvas id="ceu" aria-hidden="true"></canvas>
+  <div class="tinta-fogo" aria-hidden="true"></div>
+  <div class="progresso" aria-hidden="true"><span></span></div>
+
+  <!-- abertura -->
+  <div class="abertura" aria-hidden="true">
+    <div class="abertura-luz"></div>
+    <p>deixe a luz acesa</p>
+  </div>
+
+  <nav class="topo">
+    <a href="#inicio" class="marca">D <span>&amp;</span> A</a>
+    <a href="#livro" class="botao-topo">Ler agora</a>
+  </nav>
+
+  <main>
+
+    <!-- 1. TÍTULO -->
+    <section id="inicio" class="cena cena-titulo" data-cena="titulo">
+      <div class="fixa">
+        <p class="sobre-titulo">um romance de Carlos Daniel Araujo Santos</p>
+        <h1 class="titulo" aria-label="Destino Cruzado">
+          <span class="linha" data-letras>DESTINO</span>
+          <span class="linha" data-letras>CRUZADO</span>
+        </h1>
+        <div class="ornamento"><i></i><b></b><i></i></div>
+        <p class="frase">O fogo os separou. A luz os trará de volta.</p>
+        <div class="role">
+          <span>role a página</span>
+          <i></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. O FOGO -->
+    <section class="cena cena-fogo" data-cena="fogo">
+      <div class="fixa">
+        <div class="mar-fogo" aria-hidden="true">
+          <div class="horizonte"></div>
+          <div class="reflexo"></div>
+        </div>
+        <div class="falas">
+          <p class="fala" data-de="0.02" data-ate="0.28"><small>Santa Aurora · 2014</small>Uma vila de pescadores. <br>Um farol vermelho e branco.</p>
+          <p class="fala grande" data-de="0.30" data-ate="0.56">Eles tinham treze e doze anos <br><em>quando o mar pegou fogo.</em></p>
+          <p class="fala" data-de="0.58" data-ate="0.80">Naquela noite, Anya perdeu o pai <br>no incêndio do galpão de barcos.</p>
+          <p class="fala grande" data-de="0.82" data-ate="1.01"><em>E perdeu Dante.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. A SEPARAÇÃO -->
+    <section class="cena cena-separacao" data-cena="separacao">
+      <div class="fixa">
+        <div class="fio" aria-hidden="true"></div>
+        <div class="astro astro-dan"><span class="brilho"></span><b>Dante</b><small>o menino que contava estrelas</small></div>
+        <div class="astro astro-anya"><span class="brilho"></span><b>Anya</b><small>a menina que dizia <br><em>ninguém vai embora</em></small></div>
+        <div class="anos">
+          <span class="ano" id="ano">2014</span>
+          <p class="fala-anos">Antes do amanhecer, a família dele desapareceu. <br>Deixou um par de chinelos na varanda <br>e uma cidade inteira convencida de quem era o culpado.</p>
+        </div>
+        <p class="doze">Doze anos. <br><em>Um oceano inteiro.</em></p>
+      </div>
+    </section>
+
+    <!-- 4. O FAROL -->
+    <section class="cena cena-farol" data-cena="farol">
+      <div class="fixa">
+        <div class="farol-palco">
+          <svg class="farol" viewBox="0 0 200 520" aria-hidden="true">
+            <defs>
+              <linearGradient id="torre" x1="0" x2="1">
+                <stop offset="0" stop-color="#2d2838"/><stop offset=".45" stop-color="#d9cfd6"/><stop offset="1" stop-color="#3b3046"/>
+              </linearGradient>
+              <linearGradient id="faixa" x1="0" x2="1">
+                <stop offset="0" stop-color="#3a0f16"/><stop offset=".45" stop-color="#9a2a32"/><stop offset="1" stop-color="#3a0f16"/>
+              </linearGradient>
+              <radialGradient id="halo">
+                <stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".25" stop-color="#ffe7a8" stop-opacity=".8"/>
+                <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+              </radialGradient>
+              <clipPath id="corpo"><path d="M62 500 L138 500 L124 120 L76 120 Z"/></clipPath>
+            </defs>
+            <path d="M62 500 L138 500 L124 120 L76 120 Z" fill="url(#torre)"/>
+            <g clip-path="url(#corpo)">
+              <rect x="0" y="196" width="200" height="76" fill="url(#faixa)"/>
+              <rect x="0" y="348" width="200" height="76" fill="url(#faixa)"/>
+              <path id="escada" class="escada" d="" fill="none"/>
+            </g>
+            <rect x="66" y="108" width="68" height="12" fill="#1a1622"/>
+            <rect x="74" y="72" width="52" height="36" class="lanterna"/>
+            <path d="M68 72 L100 46 L132 72 Z" fill="#1a1622"/>
+            <circle cx="100" cy="42" r="4" fill="#1a1622"/>
+            <circle class="halo" cx="100" cy="90" r="90" fill="url(#halo)"/>
+            <circle id="subindo" class="subindo" r="5" cx="100" cy="490"/>
+            <rect x="40" y="498" width="120" height="16" fill="#0d0b14"/>
+          </svg>
+          <div class="feixe" aria-hidden="true"></div>
+        </div>
+
+        <div class="degraus">
+          <p class="rotulo">degrau</p>
+          <p class="contador"><span id="degrau">0</span><small>/118</small></p>
+          <div class="notas">
+            <p class="nota" data-de="0.00" data-ate="0.05">Construído em 1871. <br>Cento e dezoito degraus em espiral.</p>
+            <p class="nota" data-de="0.05" data-ate="0.20"><b>7.</b> O sétimo degrau range. <br><em>Sempre rangeu.</em></p>
+            <p class="nota" data-de="0.20" data-ate="0.62">Doze anos depois, ela volta como restauradora, <br>para decidir se o farol será salvo ou demolido. <br>Ele volta como bombeiro.</p>
+            <p class="nota destaque" data-de="0.62" data-ate="0.90"><b>80.</b> <span class="entalhe">D &amp; A — 2012</span> <br><em>O único lugar onde ninguém para.</em></p>
+            <p class="nota" data-de="0.90" data-ate="1.01"><b>118.</b> No alto de uma escada podre, <br>no meio de uma tempestade, <br><em>sem saber quem o outro é.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- faixa de texto gigante que corre com a rolagem -->
+    <div class="faixa-texto" aria-hidden="true">
+      <div class="faixa-linha" data-velocidade="-1"><span>cartas que nunca chegaram ◆ degraus serrados ◆ um noivo com segredos ◆ cartas que nunca chegaram ◆ degraus serrados ◆ um noivo com segredos ◆</span></div>
+      <div class="faixa-linha contorno" data-velocidade="1"><span>o fogo os separou ◆ a luz os trará de volta ◆ o fogo os separou ◆ a luz os trará de volta ◆</span></div>
+    </div>
+
+    <!-- 5. SEGREDOS (rolagem horizontal) -->
+    <section class="cena cena-segredos" data-cena="segredos">
+      <div class="fixa">
+        <h2 class="titulo-secao">Mas o passado <br><em>não ficou enterrado.</em></h2>
+        <div class="trilho" id="trilho">
+          <article class="carta">
+            <span class="num">I</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 18h48v30H8z M8 18l24 18 24-18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <h3>Cartas que nunca chegaram</h3>
+            <p>Durante doze anos, alguém decidiu o que cada um deles podia saber.</p>
+          </article>
+          <article class="carta">
+            <span class="num">II</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 52h12v-10h10v-10h10v-10h12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M36 30l6 8" stroke="currentColor" stroke-width="2" stroke-dasharray="2 3"/></svg>
+            <h3>Degraus serrados por baixo</h3>
+            <p>Nem todo acidente é um acidente. Nem toda queda foi obra do acaso.</p>
+          </article>
+          <article class="carta">
+            <span class="num">III</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="36" r="12" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="36" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M32 18l-4-6h8z" fill="currentColor"/></svg>
+            <h3>Um noivo com segredos</h3>
+            <p>Ela tinha uma vida pronta em Lisboa. Ou achava que tinha.</p>
+          </article>
+          <article class="carta">
+            <span class="num">IV</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="10" width="40" height="44" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="30" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M22 46h20" stroke="currentColor" stroke-width="2"/></svg>
+            <h3>Um homem com olhos de vidro</h3>
+            <p>O empresário mais poderoso da vila quer o farol no chão. E quer a verdade junto.</p>
+          </article>
+          <article class="carta">
+            <span class="num">V</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 20h48v32H8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20l24 16 24-16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="36" r="4" fill="currentColor"/></svg>
+            <h3>Um envelope escondido</h3>
+            <p>Guardado no único lugar onde ninguém para. Esperando por eles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. A BÚSSOLA -->
+    <section class="cena cena-bussola" data-cena="bussola">
+      <div class="fixa">
+        <div class="bussola" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
+            <circle cx="200" cy="200" r="190" fill="none" stroke="#c9a35a" stroke-width="2"/>
+            <circle cx="200" cy="200" r="176" fill="rgba(10,8,20,.65)" stroke="#c9a35a" stroke-opacity=".5"/>
+            <g id="marcas" stroke="#c9a35a" stroke-opacity=".6"></g>
+            <g font-family="Cinzel, serif" font-size="22" fill="#f2c674" text-anchor="middle">
+              <text x="200" y="62">N</text><text x="345" y="208">L</text><text x="200" y="356">S</text><text x="55" y="208">O</text>
+            </g>
+            <g id="agulha">
+              <path d="M200 70 L214 200 L200 214 L186 200 Z" fill="#f2c674"/>
+              <path d="M200 330 L214 200 L200 186 L186 200 Z" fill="#6b1e24"/>
+              <circle cx="200" cy="200" r="10" fill="#1a1622" stroke="#f2c674" stroke-width="2"/>
+            </g>
+          </svg>
+        </div>
+        <div class="falas falas-bussola">
+          <p class="fala" data-de="0.00" data-ate="0.32">Uma velha bússola de latão. <br><em>Com duas tampas.</em></p>
+          <p class="fala" data-de="0.34" data-ate="0.66">Toda bússola procura o norte. <br>Algumas passam a vida inteira girando.</p>
+          <p class="fala grande" data-de="0.68" data-ate="1.01">Algumas promessas feitas na infância <br><em>atravessam oceanos.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MANIFESTO: texto que acende palavra por palavra -->
+    <section class="cena cena-manifesto" data-cena="manifesto">
+      <div class="fixa">
+        <p class="manifesto" data-palavras>Entre o fogo que os separou e a luz que insiste em trazê-los de volta, Dante e Anya vão descobrir que toda verdade escondida tem um preço — e que algumas promessas nunca se apagam.</p>
+      </div>
+    </section>
+
+    <!-- 8. O LIVRO -->
+    <section id="livro" class="livro">
+      <div class="livro-grade">
+        <div class="livro-3d" id="livro3d">
+          <div class="livro-corpo">
+            <img src="assets/capa.jpg" alt="Capa do livro Destino Cruzado, de Carlos Daniel Araujo Santos: um farol aceso, um casal de mãos dadas e um céu estrelado" width="900" height="1440">
+            <span class="lombada"></span>
+            <span class="paginas"></span>
+          </div>
+          <div class="sombra-livro"></div>
+        </div>
+
+        <div class="livro-texto">
+          <p class="sobre-titulo">o romance</p>
+          <h2>Destino Cruzado</h2>
+          <p class="abre"><em>Eles tinham treze e doze anos quando o mar pegou fogo.</em></p>
+          <p>Naquela noite, em Santa Aurora, uma pequena vila de pescadores à sombra de um farol, Anya perdeu o pai no incêndio do galpão de barcos. E perdeu Dante, o menino que contava estrelas, cuja família desapareceu antes do amanhecer.</p>
+          <p>Doze anos depois, ela volta como restauradora, contratada para decidir se o farol deve ser salvo ou demolido. Ele volta como bombeiro, trazendo o pai à beira da morte. Com outros nomes e outros rostos, os dois se reencontram sem saber quem o outro é.</p>
+          <p>Mas há degraus serrados por baixo. Cartas que nunca chegaram. Um noivo com segredos, um empresário com olhos de vidro e um envelope escondido no único lugar onde ninguém para.</p>
+          <p class="fecha"><em>O destino os separou. Agora, ele quer terminar o que começou.</em></p>
+
+          <div class="acoes">
+            <a class="botao" href="https://www.amazon.com.br/s?k=Destino+Cruzado+Carlos+Daniel+Araujo+Santos" target="_blank" rel="noopener" id="link-amazon">
+              Comprar na Amazon <span>→</span>
+            </a>
+            <p class="ku">eBook Kindle · <b>R$ 9,99</b> · Leia grátis no Kindle Unlimited</p>
+          </div>
+
+          <ul class="selos">
+            <li><b>3</b> partes</li>
+            <li><b>24</b> capítulos</li>
+            <li><b>118</b> degraus</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. AUTOR -->
+    <section class="autor">
+      <div class="ornamento"><i></i><b></b><i></i></div>
+      <p class="sobre-titulo">o autor</p>
+      <h2>Carlos Daniel Araujo Santos</h2>
+      <p>Escrever um livro sempre foi um sonho. <em>Destino Cruzado</em> é a realização dele: uma história sobre perda, segredos de família, segundas chances e a luz que insiste em não se apagar.</p>
+      <blockquote>
+        “O destino é como o mar. Leva. <br>Mas também traz de volta.”
+      </blockquote>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="fim">É só deixar a luz acesa.</p>
+    <p>© 2026 Carlos Daniel Araujo Santos · Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- rolagem suave (se não carregar, o site funciona com a rolagem normal) -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
