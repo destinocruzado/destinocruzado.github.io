@@ -315,3 +315,7 @@ footer .fim { font-style: italic; font-size: 1.3rem; color: var(--ouro); margin-
   .role i { height: 34px; }
   .frase { margin-bottom: 70px; }
 }
+
+/* links de onde comprar */
+.ku.onde { font-size: .95rem; margin-top: .4rem; }
+.ku.onde a { color: var(--ouro); text-decoration: underline; text-underline-offset: 3px; }
